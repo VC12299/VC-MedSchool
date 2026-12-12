@@ -1,0 +1,87 @@
+.resource-centre {
+  margin: 30px 0;
+  padding: 25px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 15px;
+}
+
+.resource-heading span {
+  color: #0b8f89;
+  font-weight: 800;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+.resource-heading h2 {
+  color: #102744;
+}
+
+.resource-heading p {
+  color: #64748b;
+}
+
+.resource-form {
+  display: grid;
+  gap: 11px;
+}
+
+.resource-form label {
+  color: #102744;
+  font-weight: 700;
+  font-size: 13px;
+}
+
+.resource-form input,
+.resource-form select {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #102744;
+}
+
+.resource-form button {
+  padding: 14px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 8px;
+  background: #102744;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.resource-list {
+  margin-top: 25px;
+}
+
+.resource-list h3 {
+  color: #102744;
+}
+
+.resource-item {
+  padding: 14px;
+  margin-top: 10px;
+  border-left: 4px solid #0b8f89;
+  background: #f8fafc;
+  border-radius: 7px;
+}
+
+.resource-item h4 {
+  color: #102744;
+}
+
+.resource-item p,
+.resource-item span {
+  color: #64748b;
+  font-size: 13px;
+}
+
+@media (max-width: 600px) {
+  .resource-centre {
+    padding: 17px;
+  }
+}
